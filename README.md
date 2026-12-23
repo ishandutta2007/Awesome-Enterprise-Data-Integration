@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Data Integration](https://palantir.com)**  
-
-  Enterprise data integration and pipelining suite combining 200+ ERP/JDBC/REST/IoT connectors, visual Pipeline Builder, code-based Spark/Python transforms, and end-to-end lineage.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Fully managed, zero-maintenance automated ELT platform offering 500+ pre-built SaaS, database, and file connectors with automatic schema migrations, incremental syncs, and log-based CDC.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Managed cloud ELT platform built on the open-source Airbyte connector catalog featuring a no-code Connector Builder, AI-assisted API mapping, and automated warehouse/lakehouse loading.
-
-
-
-- **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)**  
-
-  Enterprise cloud data integration and management platform powered by CLAIRE AI offering high-scale ETL/ELT, Master Data Management (MDM), data catalog, and application integration.
-
-
-
-- **[Qlik Talend Cloud (formerly Talend)](https://qlik.com)**  
-
-  Enterprise data integration, CDC replication, and data quality platform combining visual ETL/ELT job design, API services, and automated data trust scoring across hybrid environments.
-
-
-
-- **[Matillion Data Productivity Cloud](https://matillion.com)**  
-
-  Cloud-native visual and code-optional data integration platform engineered to ingest, blend, and push down SQL/Python transformations directly inside Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[SnapLogic](https://snaplogic.com)**  
-
-  Generative integration and iPaaS platform featuring 700+ pre-built "Snaps" and SnapGPT AI pipelines for connecting enterprise applications, data warehouses, and APIs.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS and data integration suite combining low-code visual pipelines, Master Data Hub synchronization, EDI/B2B connectors, and distributed hybrid runtime Atoms.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise API-led connectivity and integration platform bridging legacy mainframes, SAP, Salesforce, databases, and cloud services via reusable Anypoint Connectors and DataWeave transformations.
-
-
-
-- **[Databricks Lakeflow](https://databricks.com)**  
-
-  Unified data engineering solution built into Databricks combining Lakeflow Connect (point-and-click SaaS/database ingestion), Lakeflow Pipelines (declarative ETL), and Lakeflow Jobs orchestration.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| --- | --- | --- | --- |
+| **[Palantir Foundry Data Integration](https://palantir.com)** | Enterprise data integration and pipelining suite combining 200+ ERP/JDBC/REST/IoT connectors, visual Pipeline Builder, code-based Spark/Python transforms, and end-to-end lineage. | Enterprise contracts typically start in the hundreds of thousands of dollars/year (no public list price). | No public free tier; sales-led PoC/pilot evaluations (e.g., up to 3-month scoped discovery packages). |
+| **[Fivetran](https://fivetran.com)** | Fully managed, zero-maintenance automated ELT platform offering 500+ pre-built SaaS, database, and file connectors with automatic schema migrations, incremental syncs, and log-based CDC. | $5/mo minimum per paid connection (1–1M MAR); ~$500/million MAR on Standard tier. | Free Forever: up to 500,000 MAR/month, 3,500 Activation MAR/month, and 5,000 transformation runs/month. |
+| **[Airbyte Cloud](https://airbyte.com)** | Managed cloud ELT platform built on the open-source Airbyte connector catalog featuring a no-code Connector Builder, AI-assisted API mapping, and automated warehouse/lakehouse loading. | Starts at $20/month (Standard plan, includes 5 credits/mo; $5/extra credit); Plus from $189/month. | 14-day free trial with 400 trial credits (~100 GB syncs, no credit card required). |
+| **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)** | Enterprise cloud data integration and management platform powered by CLAIRE AI offering high-scale ETL/ELT, Master Data Management (MDM), data catalog, and application integration. | Entry-level IPU deployments typically start around $50,000–$80,000/year. | 30-day free trial (shared sandbox with throughput/concurrency limits, business email required); plus Free Data Loader tier. |
+| **[Qlik Talend Cloud (formerly Talend)](https://qlik.com)** | Enterprise data integration, CDC replication, and data quality platform combining visual ETL/ELT job design, API services, and automated data trust scoring across hybrid environments. | Starter Edition starts around $6,000/year (up to ~50 GB/month). | 14-day free trial (no credit card required). |
+| **[Matillion Data Productivity Cloud](https://matillion.com)** | Cloud-native visual and code-optional data integration platform engineered to ingest, blend, and push down SQL/Python transformations directly inside Snowflake, Databricks, BigQuery, and Redshift. | Commercial commitments generally start around $1,000/month (~$20,000–$30,000+/year; 1–3 credits/task hour). | 14-day free trial with 500 free trial credits (no credit card required). |
+| **[SnapLogic](https://snaplogic.com)** | Generative integration and iPaaS platform featuring 700+ pre-built "Snaps" and SnapGPT AI pipelines for connecting enterprise applications, data warehouses, and APIs. | Enterprise base contracts on cloud marketplaces start around $125,000/year. | No public free tier; sales-led custom PoC / guided demo evaluation only. |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS and data integration suite combining low-code visual pipelines, Master Data Hub synchronization, EDI/B2B connectors, and distributed hybrid runtime Atoms. | Pay-As-You-Go starts at $99/month (plus usage fees, e.g., $0.05/Boomi Message). | 30-day free trial ($0, full access to core integration, mapping, and basic API management). |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise API-led connectivity and integration platform bridging legacy mainframes, SAP, Salesforce, databases, and cloud services via reusable Anypoint Connectors and DataWeave transformations. | Starts at $2,000/month ($24,000/year billed annually, includes Mule Credits). | 30-day free trial (full product portfolio access, no credit card required). |
+| **[Databricks Lakeflow](https://databricks.com)** | Unified data engineering solution built into Databricks combining Lakeflow Connect (point-and-click SaaS/database ingestion), Lakeflow Pipelines (declarative ETL), and Lakeflow Jobs orchestration. | Data Engineering starts at $0.15/DBU; Lakeflow Connect at $0.35/DBU; Zerobus Ingest at $0.050/GB. | Lakeflow Connect Free Tier: 100 free DBUs/day; plus 28-day Serverless free trial with credits & Free Edition ($0). |
 
 
 
