@@ -29,6 +29,7 @@ Whether you are a **data engineer**, **integration architect**, **platform team*
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⭐ Star History](#-star-history)
 - [⚠️ Disclaimer](#️-disclaimer)
 
@@ -110,6 +111,17 @@ Contributions are welcome! 🎉
 1. Fork this repository.  
 2. Add or update an entry (keep descriptions factual, include official links, and follow the existing table/list format).  
 3. Open a Pull Request.
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Enterprise Data Integration**! 🙏  
+If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to customize or contribute
+- 📢 **Sharing** it with your data engineering and architecture peers
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
